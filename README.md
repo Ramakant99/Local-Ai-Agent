@@ -79,10 +79,11 @@ You can easily customize all text, tooltips, and labels in the desktop UI withou
 
 ## 🚀 How To Run
 
-Use [run_assistant.py](file:///C:/src/AutoGenAiAgentReal/run_assistant.py) to launch the assistant in different modes:
+Use `run_assistant.py` to launch the assistant in different modes:
 
 ### 1. Run the FastAPI Backend Server
 Starts the web backend on port `8000`. If the frontend is built, it will serve the Web UI on `http://localhost:8000`.
+![Web UI Interface](assets/WebUi.jpg)
 ```bash
 python run_assistant.py server
 ```
@@ -95,6 +96,7 @@ python run_assistant.py task "Create a file index.html with simple hello world h
 
 ### 3. Run the Interactive CLI REPL
 Starts an interactive terminal session where you can chat with the assistant or run slash commands:
+![Interactive CLI](assets/Cli.jpg)
 ```bash
 python run_assistant.py cli
 ```
