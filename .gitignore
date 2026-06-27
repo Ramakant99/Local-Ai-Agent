@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local database & indexes
+workspace_assistant.db
+.assistant_index/
+.cache/
+
+# Environment configurations
+.env
+
+# Dependencies
+venv/
+env/
+.venv/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+
+# Agent Test Workspace Files
+/index.html
+/calculator.cpp
+/code.jpg

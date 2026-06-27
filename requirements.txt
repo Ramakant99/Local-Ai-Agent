@@ -1,0 +1,19 @@
+# FastAPI Backend Server
+fastapi
+uvicorn
+pydantic
+requests
+
+# Multi-Agent Framework (AutoGen)
+pyautogen<0.3.0
+
+# Vector Indexer & Local Code Search
+numpy
+faiss-cpu
+
+# Interactive CLI REPL
+typer
+rich
+
+# Assistant Search Tools
+duckduckgo_search
